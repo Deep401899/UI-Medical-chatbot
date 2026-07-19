@@ -1,0 +1,8 @@
+[server]
+# This tells Streamlit to use requirements.txt
+[theme]
+primaryColor = "#2E86C1"
+backgroundColor = "#F0F2F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#262730"
+font = "sans serif"
